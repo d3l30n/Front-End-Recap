@@ -1,0 +1,9 @@
+/* 1 - flex */
+ body {
+  padding-bottom: 500px;
+ }
+.flex {
+  display: flex;
+  background-color: darkgray;
+  margin-bottom: 20px;
+}
