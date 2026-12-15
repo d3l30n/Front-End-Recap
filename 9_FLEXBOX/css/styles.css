@@ -7,3 +7,10 @@
   background-color: darkgray;
   margin-bottom: 20px;
 }
+
+/* 2 - column */
+.flex-column {
+  display: flex;
+  flex-direction: column;
+  background-color: lightgray;
+}
