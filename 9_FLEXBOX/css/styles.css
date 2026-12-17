@@ -183,3 +183,17 @@
 .shorthand .different {
   flex: 3 1 400px;
 }
+
+/* auto-alignment */
+.auto-alignment {
+  display: flex;
+  height: 300px;
+  align-items: flex-end;
+  border: 1px solid purple;
+}
+
+
+
+.auto-alignment .different {
+  align-self:center ;
+}
